@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>one סושי בר – התפריט</title>
+  <meta name="description" content="התפריט של one סושי בר – תפריט אינטראקטיבי לצפייה במסעדה.">
+  <meta name="theme-color" content="#0b0a09">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="one תפריט">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/icon-180.png">
+  <link rel="apple-touch-icon" sizes="167x167" href="assets/icons/icon-167.png">
+  <link rel="apple-touch-icon" sizes="152x152" href="assets/icons/icon-152.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/icon-32.png">
+  <link rel="preload" href="assets/fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/frank-ruhl-libre-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/art/cover.jpg" as="image">
+  <link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="g-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0dcae"/>
+      <stop offset=".45" stop-color="#c9a46a"/>
+      <stop offset="1" stop-color="#8f6e3d"/>
+    </linearGradient>
+    <radialGradient id="g-petal" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#b9ab97"/>
+      <stop offset=".55" stop-color="#ece5d6"/>
+      <stop offset="1" stop-color="#fbf8f1"/>
+    </radialGradient>
+  </defs>
+
+  <symbol id="i-sakura" viewBox="-52 -52 104 104">
+    <g fill="url(#g-petal)">
+      <path d="M0-5C-14-15-18-34-7-47L0-39 7-47C18-34 14-15 0-5Z"/>
+      <path d="M0-5C-14-15-18-34-7-47L0-39 7-47C18-34 14-15 0-5Z" transform="rotate(72)"/>
+      <path d="M0-5C-14-15-18-34-7-47L0-39 7-47C18-34 14-15 0-5Z" transform="rotate(144)"/>
+      <path d="M0-5C-14-15-18-34-7-47L0-39 7-47C18-34 14-15 0-5Z" transform="rotate(216)"/>
+      <path d="M0-5C-14-15-18-34-7-47L0-39 7-47C18-34 14-15 0-5Z" transform="rotate(288)"/>
+    </g>
+    <g stroke="#c9a46a" stroke-width="1.3" stroke-linecap="round" fill="#c9a46a">
+      <path d="M0 0 0-17M0 0 16-5M0 0 10 14M0 0-10 14M0 0-16-5M0 0 9-13M0 0 15 7M0 0 0 16M0 0-15 7M0 0-9-13" fill="none"/>
+      <circle cx="0" cy="-18" r="2.1"/><circle cx="17" cy="-5.5" r="2.1"/><circle cx="10.6" cy="14.6" r="2.1"/>
+      <circle cx="-10.6" cy="14.6" r="2.1"/><circle cx="-17" cy="-5.5" r="2.1"/>
+      <circle cx="9.6" cy="-13.6" r="1.5"/><circle cx="16" cy="7.4" r="1.5"/><circle cx="0" cy="17" r="1.5"/>
+      <circle cx="-16" cy="7.4" r="1.5"/><circle cx="-9.6" cy="-13.6" r="1.5"/>
+      <circle r="3.4"/>
+    </g>
+  </symbol>
+
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.6 4.6L19 7.6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M7 4.5h10a1 1 0 0 1 1 1V20l-6-3.6L6 20V5.5a1 1 0 0 1 1-1z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></symbol>
+  <symbol id="i-photos" viewBox="0 0 24 24"><rect x="3.5" y="7" width="13.5" height="11" rx="2" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M7.5 4.5H18a2.5 2.5 0 0 1 2.5 2.5v8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></symbol>
+  <symbol id="i-chili" viewBox="0 0 24 24"><path d="M15.5 6.5c3 1.2 4.3 4.2 3.2 7.6-1.4 4.2-6.200 6.800-13.2 6.400 3.900-1 6.200-3 7-6.200.6-2.300.2-4.200 1.200-6 .4-.8 1-1.400 1.800-1.800z" fill="currentColor"/><path d="M15.4 6.600c-.2-1.600.4-2.800 1.900-3.600" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-tap" viewBox="0 0 24 24"><path d="M9.200 11.800V5.900a1.500 1.500 0 0 1 3 0v4.600l4.300.9a2 2 0 0 1 1.600 2.300l-.6 3.700a3.200 3.200 0 0 1-3.200 2.700h-2.600a3.200 3.200 0 0 1-2.600-1.300l-2.800-3.900a1.300 1.300 0 0 1 2-1.700z" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></symbol>
+  <symbol id="i-top" viewBox="0 0 24 24"><path d="M6 14l6-6 6 6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-a11y" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.4" fill="none" stroke="currentColor" stroke-width="1.5"/><circle cx="12" cy="7.2" r="1.4" fill="currentColor"/><path d="M7.3 10c3.1.9 6.300.9 9.400 0M12 10.700v3.300m0 0-2.300 4.200m2.300-4.200 2.300 4.200" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+</svg>
+
+<div class="app is-cover" id="app">
+
+  <section class="cover" id="cover" aria-labelledby="cover-title">
+    <div class="cover__backdrop" aria-hidden="true"></div>
+    <div class="cover__art" aria-hidden="true">
+      <img src="assets/art/cover.jpg" width="1728" height="768" alt="" draggable="false">
+    </div>
+    <svg class="cover__threads" viewBox="0 0 1000 750" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M-20 96C180 60 330 150 520 118S860 20 1020 64"/>
+      <path d="M-20 690C200 730 380 640 560 668s300 60 460 6"/>
+      <path d="M700 760C760 690 880 660 1020 668" class="thin"/>
+      <path d="M-20 40C120 80 250 44 380-10" class="thin"/>
+    </svg>
+    <canvas class="cover__petals" id="petals" aria-hidden="true"></canvas>
+
+    <div class="cover__top" aria-hidden="true"><i></i><span lang="ja">お品書き</span><i></i></div>
+
+    <div class="cover__bottom">
+      <button class="cover__cta" id="cover-open" type="button">
+        <span class="cover__pulse" aria-hidden="true"><svg><use href="#i-tap"/></svg></span>
+        <span class="cover__cta-text" id="cover-cta-text"></span>
+      </button>
+      <div class="cover__row">
+        <div class="cover__langs" id="cover-langs" role="group"></div>
+        <button class="cover__a11y" id="cover-a11y" type="button" data-a11y="open">
+          <svg aria-hidden="true"><use href="#i-a11y"/></svg><span id="cover-a11y-label"></span>
+        </button>
+      </div>
+    </div>
+    <h1 class="sr-only" id="cover-title">one sushi bar</h1>
+  </section>
+
+  <div class="shell" id="shell">
+    <div class="shell__bg" aria-hidden="true">
+      <div class="bgface"><i></i></div>
+      <div class="fog"><i></i><i></i><i></i></div>
+      <canvas class="bgpetals" id="bg-petals"></canvas>
+    </div>
+
+    <header class="rail" id="rail">
+      <button class="rail__logo" id="logo-btn" type="button">
+        <img src="assets/art/logo.png" width="498" height="333" alt="one sushi bar" draggable="false">
+      </button>
+      <nav class="nav" id="nav"></nav>
+      <div class="rail__deco" aria-hidden="true">
+        <svg class="rail__blossom"><use href="#i-sakura"/></svg>
+        <span class="rail__jp" lang="ja">美味しい時間</span>
+        <i class="rail__line"></i>
+        <span class="rail__motto">GOOD FOOD<br>A BRIGHTER DAY</span>
+      </div>
+      <div class="rail__tools">
+        <button class="listbtn" id="list-btn" type="button">
+          <svg aria-hidden="true"><use href="#i-list"/></svg>
+          <span id="list-btn-label"></span>
+          <b class="badge" id="list-badge" hidden>0</b>
+        </button>
+        <div class="rail__row">
+          <div class="langs" id="langs" role="group"></div>
+          <button class="a11ybtn" id="a11y-btn" type="button" data-a11y="open"><svg aria-hidden="true"><use href="#i-a11y"/></svg></button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main" id="main" tabindex="-1">
+      <div class="sections" id="sections"></div>
+      <footer class="foot" id="foot"></footer>
+    </main>
+    <canvas class="frontpetals" id="front-petals" aria-hidden="true"></canvas>
+  </div>
+
+  <div class="detail" id="detail" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="detail__bg" aria-hidden="true"></div>
+    <canvas class="detail__petals" id="dish-petals" aria-hidden="true"></canvas>
+    <div class="pager" id="pager"></div>
+    <button class="rbtn detail__close" id="detail-close" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    <button class="rbtn detail__a11y" id="detail-a11y" type="button" data-a11y="open"><svg aria-hidden="true"><use href="#i-a11y"/></svg></button>
+    <div class="detail__pager">
+      <button class="rbtn detail__nav detail__nav--prev" id="detail-prev" type="button"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+      <div class="detail__count" id="detail-count" aria-hidden="true"></div>
+      <button class="rbtn detail__nav detail__nav--next" id="detail-next" type="button"><svg aria-hidden="true"><use href="#i-chev"/></svg></button>
+    </div>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+  <div class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" aria-hidden="true">
+    <header class="drawer__head">
+      <div>
+        <h2 class="drawer__title" id="drawer-title"></h2>
+        <p class="drawer__sub" id="drawer-sub"></p>
+      </div>
+      <button class="rbtn" id="drawer-close" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+    <div class="drawer__body" id="drawer-body"></div>
+    <footer class="drawer__foot" id="drawer-foot"></footer>
+  </div>
+
+  <div class="idle" id="idle" role="alertdialog" aria-modal="true" aria-labelledby="idle-title" aria-describedby="idle-text" aria-hidden="true">
+    <div class="idle__card">
+      <svg class="idle__ring" viewBox="0 0 80 80" aria-hidden="true">
+        <circle cx="40" cy="40" r="35"/><circle cx="40" cy="40" r="35" id="idle-arc"/>
+      </svg>
+      <b class="idle__n" id="idle-n" aria-hidden="true">20</b>
+      <h2 class="idle__title" id="idle-title"></h2>
+      <p class="idle__text" id="idle-text"></p>
+      <button class="btn btn--gold" id="idle-stay" type="button"></button>
+    </div>
+  </div>
+
+  <div class="idle" id="confirm" role="alertdialog" aria-modal="true" aria-labelledby="confirm-title" aria-describedby="confirm-text" aria-hidden="true">
+    <div class="idle__card">
+      <svg class="idle__flower" aria-hidden="true"><use href="#i-sakura"/></svg>
+      <h2 class="idle__title" id="confirm-title"></h2>
+      <p class="idle__text" id="confirm-text"></p>
+      <div class="idle__btns">
+        <button class="btn btn--line" id="confirm-no" type="button"></button>
+        <button class="btn btn--gold" id="confirm-yes" type="button"></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="idle a11y" id="a11y" role="dialog" aria-modal="true" aria-labelledby="a11y-title" aria-hidden="true">
+    <div class="idle__card a11y__card">
+      <button class="rbtn a11y__close" id="a11y-close" type="button"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+      <div id="a11y-body"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div class="sr-only" id="announce" aria-live="polite" aria-atomic="true"></div>
+</div>
+
+<noscript><p style="color:#f3eee5;font:20px sans-serif;text-align:center;padding:40px">כדי להציג את התפריט יש להפעיל JavaScript.</p></noscript>
+
+<script src="js/config.js"></script>
+<script src="js/menu-data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
